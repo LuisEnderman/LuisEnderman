@@ -14,12 +14,12 @@
 </h3>
 
 <p align="center">
-  Desarrollador <b>Full-Stack</b>, diseñador gráfico/visual y fundador de
+  Estudiante de <b>Informática (IUJO)</b>, <b>UI/Visual Designer</b> y fundador de
   <a href="https://cyberstar.site"><b>CyberStar Studio</b></a>.
   <br />
-  Estudiante de <b>Informática (IUJO)</b> y entusiasta del hardware, electrónica y modding desde <b>Barquisimeto, Venezuela</b>.
+  Entusiasta del desarrollo web, el hardware, la electrónica y el modding desde <b>Barquisimeto, Venezuela</b>.
   <br />
-  <sub>Construyendo interfaces dark/cyber de alto impacto, arquitecturas escalables y sistemas donde el código se encuentra con el diseño visual.</sub>
+  <sub>Construyendo interfaces dark/cyber de alto impacto, diseño visual y proyectos digitales con identidad propia.</sub>
 </p>
 
 <br />
@@ -90,12 +90,12 @@
     <td width="50%" valign="top">
       <h3>✦ Sofispa Booking PWA</h3>
       <p>
-        Sistema full-stack de gestión de citas, agendas y administración integral para salón de belleza con experiencia instalable PWA.
+        Sistema web de gestión de citas, agendas y administración integral para salón de belleza con experiencia instalable PWA.
       </p>
       <p>
         <code>Spring Boot</code> &nbsp;<code>PostgreSQL</code> &nbsp;<code>PWA</code>
       </p>
-      <sub><code>STATUS // FULL-STACK PRODUCTION ARCHITECTURE</code></sub>
+      <sub><code>STATUS // WEB APP &amp; PWA ARCHITECTURE</code></sub>
     </td>
     <td width="50%" valign="top">
       <h3>✦ Leviatanes del Caribe 2</h3>
