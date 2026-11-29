@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Luis Enderman — CyberStar Studio Banner">
+  <title>LUIS ENDERMAN — CyberStar Studio</title>
+  <defs>
+    <!-- Deep obsidian background gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B" />
+      <stop offset="55%" stop-color="#0B0B10" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+
+    <!-- Electric purple ambient glows -->
+    <radialGradient id="purpleGlowLeft" cx="22%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28" />
+      <stop offset="45%" stop-color="#7C3AED" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="purpleGlowRight" cx="84%" cy="22%" r="34%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#6D28D9" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Emblem gradients -->
+    <linearGradient id="purpleStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+
+    <linearGradient id="emblemFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181B" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="1" />
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="orbitGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0" />
+      <stop offset="30%" stop-color="#A855F7" stop-opacity="0.65" />
+      <stop offset="70%" stop-color="#8B5CF6" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Wireframe technical grid pattern -->
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18181B" stroke-width="1" />
+      <circle cx="0" cy="0" r="1.1" fill="#27272A" />
+    </pattern>
+
+    <!-- Fine micro-grid inside sub-panels -->
+    <pattern id="microDots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#27272A" opacity="0.7" />
+    </pattern>
+
+    <!-- Subtle Y2K CRT scanlines -->
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" opacity="0.14" />
+    </pattern>
+
+    <!-- Glow filters -->
+    <filter id="glowPurple" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowSoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="cyberNoise" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0.66  0 0 0 0 0.33  0 0 0 0 0.97  0 0 0 0.045 0" />
+    </filter>
+
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="1280" height="320" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Base Layers -->
+    <rect width="1280" height="320" fill="url(#bgGrad)" />
+    <rect width="1280" height="320" fill="url(#techGrid)" />
+    <rect width="1280" height="320" fill="url(#purpleGlowLeft)" />
+    <rect width="1280" height="320" fill="url(#purpleGlowRight)" />
+
+    <!-- Subtle cyber-grunge procedural texture -->
+    <rect width="1280" height="320" filter="url(#cyberNoise)" />
+
+    <!-- Y2K Wireframe Orbital Geometry (background) -->
+    <g opacity="0.55">
+      <ellipse cx="220" cy="160" rx="175" ry="52" transform="rotate(-18 220 160)" fill="none" stroke="url(#orbitGrad)" stroke-width="1.2" />
+      <ellipse cx="1095" cy="155" rx="220" ry="62" transform="rotate(14 1095 155)" fill="none" stroke="#27272A" stroke-width="1" stroke-dasharray="6 6" />
+      <circle cx="1095" cy="155" r="95" fill="none" stroke="#18181B" stroke-width="1.2" />
+      <circle cx="1095" cy="155" r="140" fill="none" stroke="#18181B" stroke-width="0.9" stroke-dasharray="2 8" />
+    </g>
+
+    <!-- Diagonal grunge accent lines (top-right & bottom-left) -->
+    <g stroke="#27272A" stroke-width="1">
+      <line x1="940" y1="0" x2="860" y2="80" />
+      <line x1="960" y1="0" x2="880" y2="80" />
+      <line x1="980" y1="0" x2="900" y2="80" opacity="0.5" />
+      <line x1="0" y1="255" x2="65" y2="320" />
+      <line x1="0" y1="275" x2="45" y2="320" />
+    </g>
+
+    <!-- Outer HUD Tech Frame -->
+    <path d="M 30 16 L 1250 16 L 1264 30 L 1264 290 L 1250 304 L 30 304 L 16 290 L 16 30 Z"
+          fill="none" stroke="#27272A" stroke-width="1" />
+
+    <!-- Glowing Purple Corner Brackets -->
+    <g stroke="#A855F7" stroke-width="2" fill="none" filter="url(#glowSoft)">
+      <!-- Top-Left -->
+      <path d="M 16 52 L 16 30 L 30 16 L 68 16" />
+      <!-- Top-Right -->
+      <path d="M 1212 16 L 1250 16 L 1264 30 L 1264 52" />
+      <!-- Bottom-Left -->
+      <path d="M 16 268 L 16 290 L 30 304 L 68 304" />
+      <!-- Bottom-Right -->
+      <path d="M 1212 304 L 1250 304 L 1264 290 L 1264 268" />
+    </g>
+
+    <!-- HUD Reticle Crosshairs (+) & Coordinates -->
+    <g font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.8">
+      <!-- Top-left HUD -->
+      <g stroke="#8B5CF6" stroke-width="1.2">
+        <line x1="36" y1="36" x2="48" y2="36" />
+        <line x1="42" y1="30" x2="42" y2="42" />
+      </g>
+      <text x="58" y="40" fill="#71717A">SYS.NODE // <tspan fill="#A855F7">CS-01</tspan></text>
+
+      <!-- Top-right HUD -->
+      <text x="1220" y="40" text-anchor="end" fill="#71717A">10.0647°N · 69.3570°W // <tspan fill="#A855F7">ONLINE</tspan></text>
+      <g stroke="#8B5CF6" stroke-width="1.2">
+        <line x1="1232" y1="36" x2="1244" y2="36" />
+        <line x1="1238" y1="30" x2="1238" y2="42" />
+      </g>
+
+      <!-- Bottom-left HUD -->
+      <g stroke="#52525B" stroke-width="1.2">
+        <line x1="36" y1="284" x2="48" y2="284" />
+        <line x1="42" y1="278" x2="42" y2="290" />
+      </g>
+      <text x="58" y="288" fill="#52525B">BUILD.2026 // DARK.Y2K.GRID</text>
+
+      <!-- Bottom-right HUD -->
+      <text x="1220" y="288" text-anchor="end" fill="#71717A">PORTFOLIO:// <tspan fill="#E4E4E7">CYBERSTAR.SITE</tspan></text>
+      <g stroke="#8B5CF6" stroke-width="1.2">
+        <line x1="1232" y1="284" x2="1244" y2="284" />
+        <line x1="1238" y1="278" x2="1238" y2="290" />
+      </g>
+    </g>
+
+    <!-- Decorative right-side vertical telemetry ruler -->
+    <g transform="translate(1224, 90)" stroke="#27272A" stroke-width="1">
+      <line x1="12" y1="0" x2="12" y2="140" />
+      <line x1="4" y1="0" x2="12" y2="0" stroke="#8B5CF6" />
+      <line x1="7" y1="28" x2="12" y2="28" />
+      <line x1="4" y1="56" x2="12" y2="56" stroke="#A855F7" />
+      <line x1="7" y1="84" x2="12" y2="84" />
+      <line x1="7" y1="112" x2="12" y2="112" />
+      <line x1="4" y1="140" x2="12" y2="140" stroke="#8B5CF6" />
+      <circle cx="12" cy="56" r="2.5" fill="#A855F7" filter="url(#glowSoft)" />
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- LEFT: CYBER EMBLEM + GEOMETRIC "LE" MONOGRAM              -->
+    <!-- ========================================================= -->
+    <g transform="translate(215, 160)">
+      <!-- Subtle dotted backdrop square -->
+      <rect x="-102" y="-102" width="204" height="204" fill="url(#microDots)" opacity="0.55" />
+
+      <!-- Outer rotating-style dashed cyber ring -->
+      <circle cx="0" cy="0" r="96" fill="none" stroke="#27272A" stroke-width="1.2" stroke-dasharray="14 6 3 6" />
+
+      <!-- Glowing segmented purple arc accents -->
+      <path d="M -72 -64 A 96 96 0 0 1 64 -72" fill="none" stroke="#A855F7" stroke-width="2" filter="url(#glowSoft)" />
+      <path d="M 72 64 A 96 96 0 0 1 -64 72" fill="none" stroke="#8B5CF6" stroke-width="2" filter="url(#glowSoft)" />
+
+      <!-- Chamfered Octagonal Shield -->
+      <polygon points="-58,-78 58,-78 78,-58 78,58 58,78 -58,78 -78,58 -78,-58"
+               fill="url(#emblemFill)" stroke="url(#purpleStroke)" stroke-width="2.2" filter="url(#glowPurple)" />
+
+      <!-- Inner bevel frame -->
+      <polygon points="-51,-69 51,-69 69,-51 69,51 51,69 -51,69 -69,51 -69,-51"
+               fill="none" stroke="#27272A" stroke-width="1.2" />
+
+      <!-- Corner technical nodes on shield -->
+      <circle cx="-58" cy="-78" r="2.5" fill="#C084FC" />
+      <circle cx="78" cy="-58" r="2.5" fill="#C084FC" />
+      <circle cx="58" cy="78" r="2.5" fill="#C084FC" />
+      <circle cx="-78" cy="58" r="2.5" fill="#C084FC" />
+
+      <!-- Stylized Geometric "LE" Monogram (Vector Paths) -->
+      <!-- "L" in crisp pure white with 45-deg cyber chamfer -->
+      <path d="M -46 -38 L -28 -38 L -28 22 L 4 22 L -6 38 L -46 38 Z"
+            fill="#FAFAFA" />
+      <!-- Subtle purple inner edge accent on L -->
+      <path d="M -46 -38 L -42 -38 L -42 34 L -9 34 L -12 38 L -46 38 Z"
+            fill="#A855F7" opacity="0.85" />
+
+      <!-- "E" in electric purple / white cyber-cut bars -->
+      <g filter="url(#glowSoft)">
+        <!-- Top bar of E -->
+        <path d="M 0 -38 L 48 -38 L 40 -22 L 0 -22 Z" fill="#A855F7" />
+        <!-- Middle bar of E (sharp cyber arrow cut) -->
+        <path d="M 0 -8 L 38 -8 L 30 8 L 0 8 Z" fill="#FAFAFA" />
+        <!-- Bottom bar of E -->
+        <path d="M 8 22 L 48 22 L 48 38 L 0 38 Z" fill="#A855F7" />
+        <!-- Vertical spine segment connecting top & middle -->
+        <path d="M 0 -38 L 16 -38 L 16 8 L 0 8 Z" fill="#C084FC" />
+      </g>
+
+      <!-- Signature Y2K 4-point CyberStar Sparkle on Emblem -->
+      <path d="M 66 -76 Q 66 -62 80 -62 Q 66 -62 66 -48 Q 66 -62 52 -62 Q 66 -62 66 -76 Z"
+            fill="#FAFAFA" filter="url(#glowSoft)" />
+      <path d="M -76 48 Q -76 56 -68 56 Q -76 56 -76 64 Q -76 56 -84 56 Q -76 56 -76 48 Z"
+            fill="#A855F7" />
+    </g>
+
+    <!-- Connector line between emblem and typography block -->
+    <g>
+      <line x1="315" y1="160" x2="356" y2="160" stroke="#A855F7" stroke-width="1.5" />
+      <circle cx="315" cy="160" r="3" fill="#A855F7" filter="url(#glowSoft)" />
+      <rect x="352" y="156" width="8" height="8" transform="rotate(45 356 160)" fill="#09090B" stroke="#C084FC" stroke-width="1.5" />
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- CENTER-RIGHT: TYPOGRAPHY & CYBERSTAR BRANDING             -->
+    <!-- ========================================================= -->
+    <g transform="translate(382, 0)">
+      <!-- Eyebrow studio tag pill -->
+      <g transform="translate(0, 76)">
+        <rect x="0" y="0" width="388" height="28" rx="4" fill="#18181B" stroke="#8B5CF6" stroke-width="1" stroke-opacity="0.65" />
+        <circle cx="16" cy="14" r="4" fill="#A855F7" filter="url(#glowSoft)" />
+        <text x="30" y="18.5"
+              font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace"
+              font-size="12.5" font-weight="700" letter-spacing="2.2" fill="#A855F7">
+          CYBERSTAR STUDIO // BARQUISIMETO, VE
+        </text>
+        <!-- Extending hairline right of pill (rect ensures objectBoundingBox gradient renders reliably) -->
+        <rect x="402" y="13.5" width="320" height="1.2" fill="url(#accentLine)" />
+        <circle cx="402" cy="14" r="2.2" fill="#A855F7" />
+      </g>
+
+      <!-- Main Display Headline with subtle cyber-glitch shadow -->
+      <text x="3" y="176"
+            font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+            font-size="68" font-weight="900" letter-spacing="4.5" fill="#8B5CF6" opacity="0.38" filter="url(#glowSoft)">
+        LUIS ENDERMAN
+      </text>
+      <text x="0" y="174"
+            font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+            font-size="68" font-weight="900" letter-spacing="4.5" fill="#FAFAFA">
+        LUIS ENDERMAN
+      </text>
+
+      <!-- Technical Subtitle -->
+      <text x="2" y="214"
+            font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+            font-size="20.5" font-weight="500" letter-spacing="0.9" fill="#A1A1AA">
+        Full-Stack Developer
+        <tspan fill="#A855F7" font-weight="700">  •  </tspan>
+        UI/Visual Designer
+        <tspan fill="#A855F7" font-weight="700">  •  </tspan>
+        Hardware Modder
+      </text>
+
+      <!-- Lower Y2K Decorative Divider & Graphic Slashes -->
+      <g transform="translate(0, 236)">
+        <rect x="0" y="0" width="94" height="3" fill="#A855F7" filter="url(#glowSoft)" />
+        <rect x="102" y="0" width="26" height="3" fill="#8B5CF6" opacity="0.7" />
+        <rect x="134" y="0" width="10" height="3" fill="#52525B" />
+        <line x1="152" y1="1.5" x2="640" y2="1.5" stroke="#27272A" stroke-width="1" />
+
+        <!-- Mini cyber-grunge barcode / signal blocks -->
+        <g transform="translate(656, -5)" fill="#8B5CF6" opacity="0.65">
+          <rect x="0" y="0" width="3" height="12" />
+          <rect x="6" y="0" width="1.5" height="12" />
+          <rect x="10" y="0" width="5" height="12" fill="#A855F7" />
+          <rect x="18" y="0" width="2" height="12" />
+          <rect x="23" y="0" width="4" height="12" />
+          <rect x="30" y="0" width="1.5" height="12" />
+          <rect x="35" y="0" width="6" height="12" fill="#C084FC" />
+          <rect x="44" y="0" width="2" height="12" />
+          <rect x="49" y="0" width="3" height="12" />
+        </g>
+      </g>
+    </g>
+
+    <!-- Floating Y2K Chrome/Neon 4-Point Stars (CyberStar Motif) -->
+    <g>
+      <!-- Large star right -->
+      <path d="M 1140 72 Q 1140 94 1162 94 Q 1140 94 1140 116 Q 1140 94 1118 94 Q 1140 94 1140 72 Z"
+            fill="#A855F7" opacity="0.85" filter="url(#glowSoft)" />
+      <!-- Medium star right-below -->
+      <path d="M 1172 114 Q 1172 124 1182 124 Q 1172 124 1172 134 Q 1172 124 1162 124 Q 1172 124 1172 114 Z"
+            fill="#FAFAFA" opacity="0.85" />
+      <!-- Small accent star near top center -->
+      <path d="M 808 52 Q 808 59 815 59 Q 808 59 808 66 Q 808 59 801 59 Q 808 59 808 52 Z"
+            fill="#C084FC" opacity="0.65" />
+    </g>
+
+    <!-- Subtle CRT Scanline Overlay -->
+    <rect width="1280" height="320" fill="url(#scanlines)" pointer-events="none" />
+
+    <!-- Subtle Outer Border -->
+    <rect x="0.5" y="0.5" width="1279" height="319" rx="14" fill="none" stroke="#27272A" stroke-width="1" />
+  </g>
+</svg>
